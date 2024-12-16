@@ -10,7 +10,8 @@
 
 对于截堵数据，当左侧受限点为 0 ，无右侧受限点时，此模型就是所谓的「规范审查回归模型」，又称为 Tobit 模型 (Tobin，1958)。模型设定如下:
 ```math
-y_i<sup>*=x_i<sup>'\beta+\mu_i
+y_i<sup>*=x_i<sup>'\beta+\mu_i  
+\mu_i~N(0,\sigma<sup>2)
 ```
 
 
