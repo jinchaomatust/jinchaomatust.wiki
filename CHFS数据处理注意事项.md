@@ -33,5 +33,15 @@ censor_hh_income ， 0 表示未进行处理， 1 表示进行了截尾处理。
 | region | 3 | 西部 | 内蒙、广西、重庆、四川、贵州、云南、陕西、甘肃、青海、宁夏 |
 | region | 4 | 东北 | 黑龙江、辽宁、吉林 |
 
+# 4 使用及引证数据的要求与规范
+用户在任何基于中国家庭金融调查数据产生的中文研究成果均包括以下表述或类似表述声明：本研究使用的数据来自西南财经大学中国家庭金融调查与研究中心组织管理的“中国家庭金融调查”项目（CHFS）。同时引用以下一篇或多篇文献：
+（1）甘犁，吴雨，何青，何欣，弋代春著，中国家庭金融研究（2016）[M].成都：西南财经大学出版社.2019.
+（2）甘犁，尹志超，谭继军著.中国家庭金融调查报告2014[M].成都：西南财经大学出版社.2015.
+（3）甘犁，尹志超，贾男，徐舒，马双著.中国家庭金融调查报告 2012[M].成都：西南财经大学出版社.2012.
+（4）甘犁,尹志超,贾男,徐舒,马双.中国家庭资产状况及住房需求分析[J].金融研究,2013(04):1-14.
+用户在任何基于中国家庭金融调查数据产生的英文研究成果均包括以下表述或类似表述声明：The data used in this study is from the China Household Financial Survey Project (CHFS) organized and managed by China Household Financial Survey and Research Center, Southwestern University of Finance and Economics。同时引用以下一篇或多篇文献：
+（1）Li Gan, Zhichao Yin, Jijun Tan, Report on the Development of Household Finance in Rural China?2014, Springer, 2014.
+（2）Li Gan, Zhichao Yin, Nan Jia, Shu Xu, Shuang Ma, Lu Zheng, Data you need to know about China：Research Report of China Household Finance Survey?2012, Springer, 2013.
+
 *[数据下载入口](https://chfs.swufe.edu.cn)，**网页右上角**。
 
