@@ -1,1 +1,0 @@
-*[数据下载入口](https://chfs.swufe.edu.cn)，**网页右上角**。
