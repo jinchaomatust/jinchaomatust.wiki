@@ -50,7 +50,7 @@ censor_hh_income ， 0 表示未进行处理， 1 表示进行了截尾处理。
 
 （2）Li Gan, Zhichao Yin, Nan Jia, Shu Xu, Shuang Ma, Lu Zheng, Data you need to know about China：Research Report of China Household Finance Survey?2012, Springer, 2013.
 
-# 5 金融资产
+# 5 金融资产fina_asset
 金融资产与非金融资产， 金融资产包括社保账户余额、存款、现金、股票、基金、理财、债券、衍生品、非人民币资产、黄金、其他金融资产、借出款。
 
 **金融资产**=社保账户余额<sup>ind</sup>+存款余额<sup>hh</sup>+现金<sup>hh</sup>+股票市值<sup>hh</sup>+<sup>债券价值</sup>hh+基金价值<sup>hh</sup>+衍生品市值<sup>hh</sup>+理财产品价值<sup>hh</sup>+非人民币资产<sup>hh</sup>+黄金价值<sup>hh</sup>+其他金融资产<sup>hh</sup>+借出款<sup>hh</sup>
@@ -62,6 +62,9 @@ censor_hh_income ， 0 表示未进行处理， 1 表示进行了截尾处理。
 **理财产品价值**=金融理财产品价值<sup>hh</sup>+互联网理财产品价值<sup>hh</sup>
 
 **股票市值**=公开市场股票市值<sup>hh</sup>+非公开市场股票市值<sup>hh</sup>
+
+# 6 插值变量
+CHFS在计算综合变量（收入、消费、资产、负债）时，若原始变量有对应的插值变量（后缀_imp显示），则选择插值后的变量进行计算，插值相关的进一步说明参见《2019年中国家庭金融调查数据变量说明》。
 
 
 *[数据下载入口](https://chfs.swufe.edu.cn)，**网页右上角**。
