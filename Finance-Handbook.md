@@ -92,6 +92,58 @@ ISBN: 9787208064584
 * 第33章 美国的储蓄与贷款危机
 * 中英文名词对照表作者资料
 
+# 3 《区域和城市经济学手册》
+作者：彼得·尼茨坎普  
+译者：[安虎森](https://baike.baidu.com/item/%E5%AE%89%E8%99%8E%E6%A3%AE/3710007?fromModule=lemma_inlink)  
+出版时间：2001年12月1日  
+出版社：[经济科学出版社](https://baike.baidu.com/item/%E7%BB%8F%E6%B5%8E%E7%A7%91%E5%AD%A6%E5%87%BA%E7%89%88%E7%A4%BE/0?fromModule=lemma_inlink)
+
+# 4 《经济学家数学手册》
+by [Knut Sydsaeter](https://www.amazon.com/Knut-Sydsaeter/e/B001IU4U8Y/ref=dp_byline_cont_book_1) (Author), [Arne Strøm](https://www.amazon.com/Arne-Str%C3%B8m/e/B004576HI8/ref=dp_byline_cont_book_2) (Author), [Peter Berck](https://www.amazon.com/Peter-Berck/e/B001K6IJYC/ref=dp_byline_cont_book_3) (Author)  
+本书为经济学专业学生和学者提供一本专门的公式汇编。除了一些经常为经济学家所用到的数学和统计公式外，本书还包含了不少纯经济学的理论和定理。本书的公式还包含了回顾其数学内涵所需的最少限度的注解。
+## **目录**
+* 1 集合理论 关系 函数
+* 2 方程式 一元函数 复数
+* 3 极限 连续 微分（一元）
+* 4 偏导数
+* 5 弹性 替代弹性
+* 6 方程组
+* 7 不等式
+* 8 级数 泰勒公式
+* 9 积分
+* 10 差分方程
+* 11 微分方程
+* 12 欧氏空间拓扑学
+* 13 凸性
+* 14 经典最优化理论
+* 15 线性与非线性规则
+* 16 变分学和最优控制理论
+* 17 离散动态最优化
+* 18 R<sup>n</sup>中的向量 抽象空间
+* 19 矩阵
+* 20 行列式
+* 21 特征值 二次型
+* 22 特殊矩阵 Leontief方程组
+* 23 Kronecker乘积和vec运算 向量和矩阵的微分
+* 24 比较静态
+* 25 成本和利润函数的性质
+* 26 消费者理论
+* 27 金融和经济增长理论中的问题
+* 28 风险和风险规避理论
+* 29 金融和随机微积分
+* 30 非合作博弈论
+* 31 概率和统计
+* 32 概率分布 最小二乘法
+* 参考文献
+
+
+
+
+
+
+
+
+
 
 
 
