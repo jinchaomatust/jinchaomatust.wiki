@@ -136,10 +136,11 @@ chmod +x system_cleanup.sh
    - 在菜单栏中选择“前往”菜单，然后按住“Option”键，选择“资源库”。
    - 在资源库文件夹中，找到并打开“Containers”文件夹。
    - 找到com.tencent.xinWeChat文件夹，这是微信使用的数据文件夹。
+   - 或者command+shift+G，并输入下面路径（可能有变化）：
 ```
 ~/Library/Containers/com.tencent.xinWeChat/Data/Library/Application Support/com.tencent.xinWeChat/
 ```
-   - 您可以删除该文件夹中的内容来清理微信的数据。
+   - 您可以删除该文件夹中的内容来清理微信的数据（尤其是**Message**中的**MessageTemp**中的历史久远的文件）。
 
 ## 3. **使用第三方清理软件：**
    - 您也可以使用一些第三方的清理软件来清理微信的数据，例如CleanMyMac。
