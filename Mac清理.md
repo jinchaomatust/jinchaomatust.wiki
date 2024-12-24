@@ -54,3 +54,75 @@ chmod +x clear_cache.sh
 ./clear_cache.sh
 ```
 通过以上方法，你可以有效地清理macOS系统中的文件，释放存储空间并提升系统性能。
+
+
+
+
+# 以下是一些方法，可以帮助你进一步管理和清理系统中的文件：
+
+## 1. 清理系统日志和临时文件
+
+系统日志和临时文件可以占用大量空间，可以使用以下命令清理：
+```sh
+sudo rm -rf /private/var/log/*
+sudo rm -rf /private/var/tmp/*
+sudo rm -rf /var/folders/*
+```
+
+## 2. 清理应用缓存
+
+应用程序会生成大量的缓存文件，可以手动删除：
+
+```
+rm -rf ~/Library/Caches/*
+```
+
+## 3. 清理不必要的应用程序
+
+删除不再使用的应用程序：
+
+* 打开“访达”。
+* 选择“应用程序”。
+* 将不需要的应用程序拖到“回收站”。
+
+## 4. 找出大文件并删除
+
+可以使用以下命令找到超过1GB的大文件：
+
+```
+find / -type f -size +1G 2>/dev/null
+```
+
+以下是一个综合清理脚本，可以自动执行上述操作：
+
+```sh
+#!/bin/bash
+
+# 清理系统日志和临时文件
+echo "Clearing system logs and temporary files..."
+sudo rm -rf /private/var/log/*
+sudo rm -rf /private/var/tmp/*
+sudo rm -rf /var/folders/*
+
+# 清理用户缓存
+echo "Clearing user cache..."
+rm -rf ~/Library/Caches/*
+
+# 找出并列出大文件
+echo "Listing large files (over 1GB)..."
+find / -type f -size +1G 2>/dev/null
+
+echo "System cleanup completed."
+```
+将上述脚本保存为system_cleanup.sh，并在终端中运行以下命令来执行脚本：
+
+```sh
+chmod +x system_cleanup.sh
+./system_cleanup.sh
+```
+通过这些步骤，你应该能够有效地清理macOS系统中的文件，释放更多的存储空间。
+
+
+
+
+source:[Copilot](https://github.com/copilot)
