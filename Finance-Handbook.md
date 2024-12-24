@@ -99,7 +99,8 @@ ISBN: 9787208064584
 出版社：[经济科学出版社](https://baike.baidu.com/item/%E7%BB%8F%E6%B5%8E%E7%A7%91%E5%AD%A6%E5%87%BA%E7%89%88%E7%A4%BE/0?fromModule=lemma_inlink)
 
 # 4 《经济学家数学手册》
-by [Knut Sydsaeter](https://www.amazon.com/Knut-Sydsaeter/e/B001IU4U8Y/ref=dp_byline_cont_book_1) (Author), [Arne Strøm](https://www.amazon.com/Arne-Str%C3%B8m/e/B004576HI8/ref=dp_byline_cont_book_2) (Author), [Peter Berck](https://www.amazon.com/Peter-Berck/e/B001K6IJYC/ref=dp_byline_cont_book_3) (Author)  
+by [Knut Sydsaeter](https://www.amazon.com/Knut-Sydsaeter/e/B001IU4U8Y/ref=dp_byline_cont_book_1) (Author), [Arne Strøm](https://www.amazon.com/Arne-Str%C3%B8m/e/B004576HI8/ref=dp_byline_cont_book_2) (Author), [Peter Berck](https://www.amazon.com/Peter-Berck/e/B001K6IJYC/ref=dp_byline_cont_book_3) (Author)
+## **内容简介**    
 本书为经济学专业学生和学者提供一本专门的公式汇编。除了一些经常为经济学家所用到的数学和统计公式外，本书还包含了不少纯经济学的理论和定理。本书的公式还包含了回顾其数学内涵所需的最少限度的注解。
 ## **目录**
 * 1 集合理论 关系 函数
