@@ -53,7 +53,16 @@ censor_hh_income ， 0 表示未进行处理， 1 表示进行了截尾处理。
 # 5 金融资产
 金融资产与非金融资产， 金融资产包括社保账户余额、存款、现金、股票、基金、理财、债券、衍生品、非人民币资产、黄金、其他金融资产、借出款。
 
-金融资产=社保账户余额<sup>ind</sup>+存款余额<sup>hh</sup>+现金<sup>hh</sup>+股票市值<sup>hh</sup>+<sup>债券价值</sup>hh+基金价值<sup>hh</sup>+衍生品市值<sup>hh</sup>+理财产品价值<sup>hh</sup>+非人民币资产<sup>hh</sup>+黄金价值<sup>hh</sup>+其他金融资产<sup>hh</sup>+借出款<sup>hh</sup>
+**金融资产**=社保账户余额<sup>ind</sup>+存款余额<sup>hh</sup>+现金<sup>hh</sup>+股票市值<sup>hh</sup>+<sup>债券价值</sup>hh+基金价值<sup>hh</sup>+衍生品市值<sup>hh</sup>+理财产品价值<sup>hh</sup>+非人民币资产<sup>hh</sup>+黄金价值<sup>hh</sup>+其他金融资产<sup>hh</sup>+借出款<sup>hh</sup>
+
+**存款余额**=活期账户余额<sup>hh</sup>+股票账户现金余额<sup>hh</sup>+定期账户余额<sup>hh</sup>
+
+**社保账户余额**=养老金账户余额<sup>ind</sup>+企业年金余额<sup>ind</sup>+医疗保险账户余额<sup>ind</sup>+公积金账户余额<sup>ind</sup>
+
+**理财产品价值**=金融理财产品价值<sup>hh</sup>+互联网理财产品价值<sup>hh</sup>
+
+**股票市值**=公开市场股票市值<sup>hh</sup>+非公开市场股票市值<sup>hh</sup>
+
 
 *[数据下载入口](https://chfs.swufe.edu.cn)，**网页右上角**。
 
