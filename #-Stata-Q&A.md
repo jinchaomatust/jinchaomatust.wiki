@@ -10,3 +10,4 @@ distplot variable
 ```
 distplot variable if variable<=20, recast(area) fc(%25) color(red)
 ```
+[source](https://zhuanlan.zhihu.com/p/583647369)
